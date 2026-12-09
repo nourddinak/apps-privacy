@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — BandLock (Google Play)</title>
+  <meta name="description" content="Privacy Policy for BandLock on Google Play (com.nourddinak.bandlock.play). Locks your Wi-Fi to the 5 GHz, 6 GHz or 2.4 GHz band, no root.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --text-muted: #666666;
+      --border: #e5e5e5;
+      --accent: #000000;
+      --highlight-bg: #f8f9fa;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121212;
+      --text: #ededed;
+      --text-muted: #888888;
+      --border: #262626;
+      --accent: #ffffff;
+      --highlight-bg: #1a1a1a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      padding: 48px 24px 80px;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 16px;
+    }
+
+    .lang-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 14px;
+      font-family: inherit;
+      padding: 0;
+    }
+
+    .lang-btn:hover, .lang-btn.active {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .theme-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .theme-btn:hover {
+      color: var(--text);
+    }
+
+    /* Typography */
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: var(--text-muted);
+    }
+
+    ul {
+      margin: 0 0 20px 20px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .note {
+      background: var(--highlight-bg);
+      border-left: 3px solid var(--accent);
+      padding: 16px 20px;
+      margin: 24px 0;
+      font-size: 15px;
+    }
+
+    .note p {
+      margin-bottom: 0;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* RTL Support */
+    [dir="rtl"] {
+      text-align: right;
+    }
+
+    [dir="rtl"] ul {
+      margin: 0 20px 20px 0;
+    }
+
+    [dir="rtl"] .note {
+      border-left: none;
+      border-right: 3px solid var(--accent);
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 32px 16px 60px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="top-bar">
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('en')" id="btn-en">English</button>
+        <button class="lang-btn" onclick="setLang('fr')" id="btn-fr">Français</button>
+        <button class="lang-btn" onclick="setLang('ar')" id="btn-ar">العربية</button>
+      </div>
+      <button class="theme-btn" onclick="toggleTheme()" id="theme-btn">Dark mode</button>
+    </div>
+
+    <!-- English Content -->
+    <div id="content-en" class="lang-content">
+      <h1>Privacy Policy for BandLock (Google Play)</h1>
+      <div class="meta">Effective Date: December 9, 2026 &nbsp;|&nbsp; Package: com.nourddinak.bandlock.play &nbsp;|&nbsp; Developer: nourddinak</div>
+
+      <div class="note">
+        <p><strong>Short version:</strong> your Wi-Fi names, passwords and access points stay on your phone and are never sent anywhere. This version shows ads from Google AdMob, and if the app crashes it sends an anonymous crash report to Google Firebase. You can turn crash reports off in Settings.</p>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>This policy explains how the Google Play version of BandLock ("BandLock") handles information. BandLock keeps your phone on the Wi-Fi band you choose (5 GHz, 6 GHz or 2.4 GHz) using Android's own Wi-Fi suggestion feature. It has no accounts and no servers of its own. The free version on GitHub has its own policy at <a href="https://bandlock.bridgeapi.top/privacy.html">bandlock.bridgeapi.top/privacy.html</a>.</p>
+
+      <h2>2. Data that stays on your phone</h2>
+      <ul>
+        <li><strong>Wi-Fi networks you lock:</strong> network names (SSIDs), access point addresses (BSSIDs), signal and band, used only to keep the lock working.</li>
+        <li><strong>Wi-Fi passwords:</strong> encrypted with a key in the Android Keystore. They never leave your phone.</li>
+        <li><strong>Settings:</strong> your band, fallback choice, language and crash-report switch.</li>
+      </ul>
+      <p>This data is excluded from cloud backups and is erased when you clear BandLock's data or uninstall it.</p>
+
+      <h2>3. Ads (Google AdMob)</h2>
+      <p>BandLock shows ads served by Google AdMob to support development. To show and measure ads, the Google Mobile Ads SDK may collect:</p>
+      <ul>
+        <li>your device's <strong>advertising ID</strong>,</li>
+        <li><strong>IP address</strong> and the approximate location it implies,</li>
+        <li><strong>device and app information</strong> (model, Android version, language, app version),</li>
+        <li><strong>ad interactions</strong> (views and taps) and diagnostics.</li>
+      </ul>
+      <p>This data goes to Google, not to us, and is handled under Google's policies: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>. In the EEA, the UK and Switzerland, BandLock asks for your consent with Google's consent form before personalized ads are shown, and you can change your choice later. Anywhere, you can reset or delete your advertising ID in Android Settings &rarr; Privacy &rarr; Ads. Ads never receive your Wi-Fi names, access points or passwords.</p>
+
+      <h2>4. Crash reports (Google Firebase Crashlytics)</h2>
+      <p>On by default, off any time in <strong>Settings &rarr; Crash reports</strong>. If BandLock crashes, a report is sent to Firebase Crashlytics with the error and stack trace, app version, phone maker and model, Android and One UI version, security patch level, basic device state at the time (such as free memory) and a random Firebase installation ID. It never contains Wi-Fi names, BSSIDs, MAC addresses or passwords. Reports are used only to fix bugs and are deleted by Firebase after 90 days. See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+
+      <h2>5. Other network use</h2>
+      <ul>
+        <li><strong>Speed test (only when you tap it):</strong> downloads a test file from Cloudflare (speed.cloudflare.com).</li>
+      </ul>
+
+      <h2>6. Permissions</h2>
+      <ul>
+        <li><strong>Location (precise and "all the time"):</strong> Android only shows Wi-Fi scan results to apps with location access, also while the lock runs in the background. BandLock reads Wi-Fi bands and signal only; it never records, stores or sends your location.</li>
+        <li><strong>Nearby Wi-Fi devices, Wi-Fi state and change:</strong> read Wi-Fi bands and signal and apply the band lock.</li>
+        <li><strong>Notifications:</strong> show the lock status and alerts.</li>
+        <li><strong>Foreground service and run at startup:</strong> keep the lock working in the background and after a restart.</li>
+        <li><strong>Battery optimisation exemption (optional):</strong> only if you allow it, so Android does not stop the lock.</li>
+        <li><strong>Internet and advertising ID:</strong> for ads, crash reports and the speed test.</li>
+      </ul>
+
+      <h2>7. Sharing and selling</h2>
+      <p>We do not sell your data. Data is shared only with Google as described above (AdMob for ads, Firebase for crash reports). We do not receive your advertising ID or IP address ourselves.</p>
+
+      <h2>8. Your choices and deleting data</h2>
+      <ul>
+        <li>Turn crash reports off in Settings &rarr; Crash reports.</li>
+        <li>Change ad consent (EEA, UK, Switzerland) from BandLock's settings, and reset or delete your advertising ID in Android settings.</li>
+        <li>Uninstall BandLock to erase everything it stored on your phone.</li>
+        <li>To ask about or delete crash reports linked to your installation, email us (see below).</li>
+      </ul>
+
+      <h2>9. Children's privacy</h2>
+      <p>BandLock is a general utility, not directed at children under 13, and does not knowingly collect personal data from children.</p>
+
+      <h2>10. Changes and contact</h2>
+      <p>We may update this policy. Changes will be posted on this page with a new effective date.</p>
+      <p>Questions? Contact us at <a href="mailto:hmola307@gmail.com">hmola307@gmail.com</a>. Please never send Wi-Fi passwords.</p>
+    </div>
+
+    <!-- French Content -->
+    <div id="content-fr" class="lang-content" style="display: none;">
+      <h1>Politique de confidentialité — BandLock (Google Play)</h1>
+      <div class="meta">Date d'effet : 9 décembre 2026 &nbsp;|&nbsp; Paquet : com.nourddinak.bandlock.play &nbsp;|&nbsp; Développeur : nourddinak</div>
+
+      <div class="note">
+        <p><strong>En bref :</strong> vos noms de Wi-Fi, mots de passe et points d'accès restent sur votre téléphone et ne sont jamais envoyés. Cette version affiche des publicités Google AdMob et, en cas de plantage, envoie un rapport anonyme à Google Firebase. Vous pouvez désactiver les rapports dans les Paramètres.</p>
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>Cette politique explique comment la version Google Play de BandLock (« BandLock ») traite les informations. BandLock maintient votre téléphone sur la bande Wi-Fi choisie (5 GHz, 6 GHz ou 2,4 GHz) grâce aux suggestions Wi-Fi d'Android. Il n'a ni compte ni serveur. La version gratuite sur GitHub a sa propre politique : <a href="https://bandlock.bridgeapi.top/privacy.html">bandlock.bridgeapi.top/privacy.html</a>.</p>
+
+      <h2>2. Données qui restent sur votre téléphone</h2>
+      <ul>
+        <li><strong>Réseaux Wi-Fi verrouillés :</strong> noms (SSID), adresses des points d'accès (BSSID), signal et bande, utilisés uniquement pour le verrouillage.</li>
+        <li><strong>Mots de passe Wi-Fi :</strong> chiffrés avec une clé de l'Android Keystore. Ils ne quittent jamais votre téléphone.</li>
+        <li><strong>Réglages :</strong> bande, choix de secours, langue et option des rapports de plantage.</li>
+      </ul>
+      <p>Ces données sont exclues des sauvegardes cloud et sont effacées si vous videz les données de BandLock ou le désinstallez.</p>
+
+      <h2>3. Publicités (Google AdMob)</h2>
+      <p>BandLock affiche des publicités Google AdMob pour financer le développement. Pour afficher et mesurer les annonces, le SDK Google Mobile Ads peut collecter :</p>
+      <ul>
+        <li>l'<strong>identifiant publicitaire</strong> de l'appareil,</li>
+        <li>l'<strong>adresse IP</strong> et la localisation approximative qui en découle,</li>
+        <li>des <strong>informations sur l'appareil et l'application</strong> (modèle, version d'Android, langue, version de l'application),</li>
+        <li>les <strong>interactions avec les annonces</strong> (affichages, clics) et des diagnostics.</li>
+      </ul>
+      <p>Ces données sont envoyées à Google, pas à nous, selon ses règles : <a href="https://policies.google.com/technologies/partner-sites">utilisation des informations par Google</a>. Dans l'EEE, au Royaume-Uni et en Suisse, BandLock demande votre consentement via le formulaire de Google avant toute publicité personnalisée, et vous pouvez modifier votre choix. Partout, vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans Paramètres Android &rarr; Confidentialité &rarr; Annonces. Les publicités ne reçoivent jamais vos noms de Wi-Fi, points d'accès ou mots de passe.</p>
+
+      <h2>4. Rapports de plantage (Google Firebase Crashlytics)</h2>
+      <p>Activés par défaut, désactivables dans <strong>Paramètres &rarr; Rapports de plantage</strong>. En cas de plantage, un rapport est envoyé à Firebase Crashlytics : erreur et trace, version de l'application, fabricant et modèle, versions d'Android et de One UI, correctif de sécurité, état de l'appareil (comme la mémoire libre) et un identifiant d'installation Firebase aléatoire. Il ne contient jamais de noms de Wi-Fi, BSSID, adresses MAC ou mots de passe. Les rapports servent uniquement à corriger les bugs et sont supprimés par Firebase après 90 jours. Voir <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+
+      <h2>5. Autres connexions</h2>
+      <ul>
+        <li><strong>Test de débit (uniquement si vous le lancez) :</strong> télécharge un fichier de test depuis Cloudflare (speed.cloudflare.com).</li>
+      </ul>
+
+      <h2>6. Autorisations</h2>
+      <ul>
+        <li><strong>Localisation (précise et « toujours ») :</strong> Android ne donne les résultats Wi-Fi qu'aux applications ayant la localisation, y compris en arrière-plan. BandLock lit seulement les bandes et le signal ; il n'enregistre, ne stocke ni n'envoie jamais votre position.</li>
+        <li><strong>Appareils Wi-Fi à proximité, état et modification du Wi-Fi :</strong> lire les bandes et appliquer le verrouillage.</li>
+        <li><strong>Notifications :</strong> état du verrouillage et alertes.</li>
+        <li><strong>Service de premier plan et démarrage :</strong> garder le verrouillage actif en arrière-plan et après un redémarrage.</li>
+        <li><strong>Exemption d'optimisation de la batterie (facultative) :</strong> seulement si vous l'autorisez.</li>
+        <li><strong>Internet et identifiant publicitaire :</strong> publicités, rapports de plantage et test de débit.</li>
+      </ul>
+
+      <h2>7. Partage et vente</h2>
+      <p>Nous ne vendons pas vos données. Elles sont partagées uniquement avec Google comme décrit ci-dessus (AdMob, Firebase). Nous ne recevons ni votre identifiant publicitaire ni votre adresse IP.</p>
+
+      <h2>8. Vos choix et suppression</h2>
+      <ul>
+        <li>Désactivez les rapports dans Paramètres &rarr; Rapports de plantage.</li>
+        <li>Modifiez le consentement publicitaire (EEE, Royaume-Uni, Suisse) dans les paramètres de BandLock, et réinitialisez ou supprimez l'identifiant publicitaire dans Android.</li>
+        <li>Désinstallez BandLock pour effacer tout ce qu'il a enregistré.</li>
+        <li>Pour toute question ou suppression de rapports, écrivez-nous (voir ci-dessous).</li>
+      </ul>
+
+      <h2>9. Vie privée des enfants</h2>
+      <p>BandLock est un utilitaire général, non destiné aux enfants de moins de 13 ans, et ne collecte sciemment aucune donnée personnelle d'enfants.</p>
+
+      <h2>10. Modifications et contact</h2>
+      <p>Cette politique peut être mise à jour ; les changements seront publiés ici avec une nouvelle date d'effet.</p>
+      <p>Des questions ? Écrivez à <a href="mailto:hmola307@gmail.com">hmola307@gmail.com</a>. N'envoyez jamais de mots de passe Wi-Fi.</p>
+    </div>
+
+    <!-- Arabic Content -->
+    <div id="content-ar" class="lang-content" style="display: none;" dir="rtl">
+      <h1>سياسة الخصوصية لتطبيق BandLock (Google Play)</h1>
+      <div class="meta">تاريخ السريان: 9 ديسمبر 2026 &nbsp;|&nbsp; اسم الحزمة: com.nourddinak.bandlock.play &nbsp;|&nbsp; المطوّر: nourddinak</div>
+
+      <div class="note">
+        <p><strong>باختصار:</strong> أسماء شبكات Wi-Fi وكلمات مرورها ونقاط الوصول تبقى على هاتفك ولا تُرسل أبداً. تعرض هذه النسخة إعلانات من Google AdMob، وإذا تعطل التطبيق يرسل تقرير أعطال مجهول الهوية إلى Google Firebase، ويمكنك إيقاف التقارير من الإعدادات.</p>
+      </div>
+
+      <h2>1. مقدمة</h2>
+      <p>توضح هذه السياسة كيف تتعامل نسخة Google Play من BandLock مع المعلومات. يُبقي BandLock هاتفك على نطاق Wi-Fi الذي تختاره (5 أو 6 أو 2.4 غيغاهرتز) باستخدام ميزة اقتراحات Wi-Fi في أندرويد، دون حسابات أو خوادم خاصة. للنسخة المجانية على GitHub سياسة خاصة بها: <a href="https://bandlock.bridgeapi.top/privacy.html">bandlock.bridgeapi.top/privacy.html</a>.</p>
+
+      <h2>2. بيانات تبقى على هاتفك</h2>
+      <ul>
+        <li><strong>الشبكات المقفلة:</strong> أسماء الشبكات (SSID) وعناوين نقاط الوصول (BSSID) والإشارة والنطاق، وتُستخدم فقط لإبقاء القفل يعمل.</li>
+        <li><strong>كلمات مرور Wi-Fi:</strong> مشفّرة بمفتاح في Android Keystore ولا تغادر هاتفك أبداً.</li>
+        <li><strong>الإعدادات:</strong> النطاق وخيار البديل واللغة وخيار تقارير الأعطال.</li>
+      </ul>
+      <p>هذه البيانات مستثناة من النسخ الاحتياطي السحابي وتُحذف عند مسح بيانات BandLock أو إزالة تثبيته.</p>
+
+      <h2>3. الإعلانات (Google AdMob)</h2>
+      <p>يعرض BandLock إعلانات من Google AdMob لدعم التطوير. لعرض الإعلانات وقياسها قد تجمع حزمة Google Mobile Ads:</p>
+      <ul>
+        <li><strong>معرّف الإعلانات</strong> الخاص بجهازك،</li>
+        <li><strong>عنوان IP</strong> والموقع التقريبي المستنتج منه،</li>
+        <li><strong>معلومات الجهاز والتطبيق</strong> (الطراز، إصدار أندرويد، اللغة، إصدار التطبيق)،</li>
+        <li><strong>التفاعل مع الإعلانات</strong> (المشاهدات والنقرات) وبيانات التشخيص.</li>
+      </ul>
+      <p>تذهب هذه البيانات إلى Google وليس إلينا، وتخضع لسياساتها: <a href="https://policies.google.com/technologies/partner-sites">كيف تستخدم Google المعلومات</a>. في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا يطلب BandLock موافقتك عبر نموذج Google قبل عرض إعلانات مخصصة، ويمكنك تغيير اختيارك لاحقاً. وفي كل مكان يمكنك إعادة تعيين معرّف الإعلانات أو حذفه من إعدادات أندرويد &larr; الخصوصية &larr; الإعلانات. لا تتلقى الإعلانات أبداً أسماء شبكاتك أو نقاط الوصول أو كلمات المرور.</p>
+
+      <h2>4. تقارير الأعطال (Google Firebase Crashlytics)</h2>
+      <p>مفعّلة افتراضياً ويمكن إيقافها في <strong>الإعدادات &larr; تقارير الأعطال</strong>. عند حدوث عطل يُرسل تقرير إلى Firebase Crashlytics يتضمن الخطأ وتتبع المكدس وإصدار التطبيق والشركة المصنعة والطراز وإصدار أندرويد وOne UI ومستوى تصحيح الأمان وحالة الجهاز (مثل الذاكرة المتاحة) ومعرّف تثبيت عشوائياً من Firebase. لا يحتوي أبداً على أسماء الشبكات أو BSSID أو عناوين MAC أو كلمات المرور. تُستخدم التقارير لإصلاح الأخطاء فقط وتحذفها Firebase بعد 90 يوماً. راجع <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+
+      <h2>5. استخدامات أخرى للشبكة</h2>
+      <ul>
+        <li><strong>اختبار السرعة (فقط عندما تضغط عليه):</strong> ينزّل ملف اختبار من Cloudflare (speed.cloudflare.com).</li>
+      </ul>
+
+      <h2>6. الأذونات</h2>
+      <ul>
+        <li><strong>الموقع (الدقيق و"طوال الوقت"):</strong> لا يعرض أندرويد نتائج فحص Wi-Fi إلا للتطبيقات التي لديها إذن الموقع، حتى أثناء عمل القفل في الخلفية. يقرأ BandLock النطاقات والإشارة فقط ولا يسجل موقعك أو يخزنه أو يرسله أبداً.</li>
+        <li><strong>أجهزة Wi-Fi القريبة وحالة Wi-Fi وتغييرها:</strong> لقراءة النطاقات وتطبيق القفل.</li>
+        <li><strong>الإشعارات:</strong> لعرض حالة القفل والتنبيهات.</li>
+        <li><strong>خدمة المقدمة والتشغيل عند بدء الجهاز:</strong> لإبقاء القفل يعمل في الخلفية وبعد إعادة التشغيل.</li>
+        <li><strong>استثناء تحسين البطارية (اختياري):</strong> فقط إذا سمحت بذلك.</li>
+        <li><strong>الإنترنت ومعرّف الإعلانات:</strong> للإعلانات وتقارير الأعطال واختبار السرعة.</li>
+      </ul>
+
+      <h2>7. المشاركة والبيع</h2>
+      <p>نحن لا نبيع بياناتك. تُشارك فقط مع Google كما هو موضح أعلاه (AdMob للإعلانات وFirebase لتقارير الأعطال)، ولا نتلقى نحن معرّف الإعلانات أو عنوان IP.</p>
+
+      <h2>8. خياراتك وحذف البيانات</h2>
+      <ul>
+        <li>أوقف تقارير الأعطال من الإعدادات &larr; تقارير الأعطال.</li>
+        <li>غيّر موافقة الإعلانات (أوروبا والمملكة المتحدة وسويسرا) من إعدادات BandLock، وأعد تعيين معرّف الإعلانات أو احذفه من إعدادات أندرويد.</li>
+        <li>أزل تثبيت BandLock لحذف كل ما خزّنه على هاتفك.</li>
+        <li>للاستفسار أو لطلب حذف تقارير الأعطال، راسلنا (انظر أدناه).</li>
+      </ul>
+
+      <h2>9. خصوصية الأطفال</h2>
+      <p>BandLock أداة عامة غير موجهة للأطفال دون 13 عاماً، ولا يجمع عن قصد أي بيانات شخصية منهم.</p>
+
+      <h2>10. التغييرات والاتصال</h2>
+      <p>قد نحدّث هذه السياسة، وستُنشر التغييرات في هذه الصفحة مع تاريخ سريان جديد.</p>
+      <p>لأي أسئلة تواصل معنا عبر <a href="mailto:hmola307@gmail.com">hmola307@gmail.com</a>. لا ترسل أبداً كلمات مرور Wi-Fi.</p>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 BandLock by nourddinak (com.nourddinak.bandlock.play). All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const btn = document.getElementById('theme-btn');
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      btn.innerText = next === 'dark' ? 'Light mode' : 'Dark mode';
+    }
+
+    function setLang(lang) {
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('btn-' + lang).classList.add('active');
+      document.querySelectorAll('.lang-content').forEach(c => c.style.display = 'none');
+      document.getElementById('content-' + lang).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
